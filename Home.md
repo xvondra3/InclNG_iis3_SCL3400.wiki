@@ -29,7 +29,7 @@ Testovaná deska se k RPi4 připojuje přes 10pinový konektor J2 (barevný ploc
 | 9 | bílá | CSAC |
 | 10 | červená | MISO |
 
-> **TODO:** ověřit piny 6, 7 a 9 podle schématu desky a tabulku opravit.
+
 
 ### Propojení s Raspberry Pi 4
 
